@@ -19,11 +19,18 @@ It demonstrates key Object-Oriented Programming (OOP) concepts such as:
 
 
 ## How to run
-### 1. Compile 
+
+### 1. Change directory to /src 
+``` bash 
+cd src
+```
+
+### 2. Compile 
 ```bash 
 javac main.java
 ```
 
-### 2. Run testcases
+### 3. Run testcases
 ```bash 
 java main.java
+```
