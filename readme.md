@@ -21,6 +21,9 @@ It demonstrates key Object-Oriented Programming (OOP) concepts such as:
 ## How to run
 ### 1. Compile 
 ```bash 
-javac Main.java
-java Main.java
+javac main.java
+```
 
+### 2. Run testcases
+```bash 
+java main.java
